@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { Landmark, AlertTriangle } from "lucide-react";
+import { AlertTriangle } from "lucide-react";
+import briLogo from "@/assets/bri-logo.svg";
 
 export default function PaymentSection() {
   return (
@@ -12,9 +13,7 @@ export default function PaymentSection() {
         </motion.div>
 
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="bg-card border border-border rounded-2xl p-8 text-center">
-          <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-primary/15 text-primary mb-6">
-            <Landmark size={28} />
-          </div>
+          <img src={briLogo} alt="Bank BRI" className="h-10 mx-auto mb-6" />
           <h3 className="text-lg font-bold mb-4">Bank BRI</h3>
           <p className="text-2xl font-extrabold text-primary tracking-wider mb-2">108501001305565</p>
           <p className="text-muted-foreground font-semibold mb-8">A/N: LPK Zein Training Center</p>
