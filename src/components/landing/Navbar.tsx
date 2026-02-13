@@ -2,7 +2,7 @@ import logo from "@/assets/logo.png";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 
-const WA_LINK = "https://wa.me/6281234567890?text=Halo%20Admin%2C%20saya%20ingin%20bertanya%20tentang%20pelatihan";
+const WA_LINK = "https://wa.me/6281269413344?text=Halo%20Admin%2C%20saya%20ingin%20bertanya%20tentang%20pelatihan";
 
 const navItems = [
   { label: "Program", href: "#program" },
@@ -27,7 +27,7 @@ export default function Navbar() {
               {item.label}
             </a>
           ))}
-          <a href={WA_LINK} target="_blank" rel="noopener noreferrer" className="bg-accent text-accent-foreground font-bold text-sm px-5 py-2.5 rounded-lg hover:brightness-110 transition">
+          <a href={WA_LINK} target="_blank" rel="noopener noreferrer" className="shimmer-btn bg-accent text-accent-foreground font-bold text-sm px-5 py-2.5 rounded-lg hover:brightness-110 transition">
             Daftar Sekarang
           </a>
         </div>

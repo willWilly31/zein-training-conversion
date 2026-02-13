@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import heroImg from "@/assets/training-1.jpeg";
 import { Award, ShieldCheck, FileText } from "lucide-react";
 
-const WA_LINK = "https://wa.me/6281234567890?text=Halo%20Admin%2C%20saya%20ingin%20konsultasi%20pelatihan";
+const WA_LINK = "https://wa.me/6281269413344?text=Halo%20Admin%2C%20saya%20ingin%20konsultasi%20pelatihan";
 
 const trustPoints = [
   { icon: Award, text: "Sertifikat Resmi" },
@@ -44,7 +44,7 @@ export default function HeroSection() {
 
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row gap-4">
-            <a href="#program" className="bg-accent text-accent-foreground font-bold text-base px-8 py-4 rounded-xl text-center hover:brightness-110 transition shadow-lg shadow-accent/20">
+            <a href="#program" className="shimmer-btn bg-accent text-accent-foreground font-bold text-base px-8 py-4 rounded-xl text-center hover:brightness-110 transition shadow-lg shadow-accent/20">
               Daftar Sekarang
             </a>
             <a href={WA_LINK} target="_blank" rel="noopener noreferrer" className="border-2 border-primary text-primary font-bold text-base px-8 py-4 rounded-xl text-center hover:bg-primary hover:text-primary-foreground transition">
