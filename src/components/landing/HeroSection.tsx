@@ -26,7 +26,7 @@ export default function HeroSection() {
           </span>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4">
             Pelatihan Teknisi HP{" "}
-            <span className="text-primary">Profesional</span>
+            <span className="shimmer-text">Profesional</span>
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed">
             Dari Nol Sampai Siap Kerja & Siap Buka Usaha
