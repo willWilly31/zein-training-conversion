@@ -1,8 +1,17 @@
-import { motion } from "framer-motion";
-import heroImg from "@/assets/training-1.jpeg";
+import { motion, AnimatePresence } from "framer-motion";
+import { useState, useEffect } from "react";
 import { Award, ShieldCheck, FileText } from "lucide-react";
 
+import training1 from "@/assets/training-1.jpeg";
+import training2 from "@/assets/training-2.jpeg";
+import training3 from "@/assets/training-3.jpeg";
+import training4 from "@/assets/training-4.jpeg";
+import photoTeam from "@/assets/photo-team.png";
+import photoTeam2 from "@/assets/photo-team-2.png";
+
 const WA_LINK = "https://wa.me/6281269413344?text=Halo%20Admin%2C%20saya%20ingin%20konsultasi%20pelatihan";
+
+const heroImages = [training1, training2, training3, training4, photoTeam, photoTeam2];
 
 const trustPoints = [
   { icon: Award, text: "Sertifikat Resmi" },
@@ -11,12 +20,45 @@ const trustPoints = [
 ];
 
 export default function HeroSection() {
+  const [current, setCurrent] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrent((prev) => (prev + 1) % heroImages.length);
+    }, 4000);
+    return () => clearInterval(timer);
+  }, []);
+
   return (
     <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
-      {/* BG image */}
-      <div className="absolute inset-0">
-        <img src={heroImg} alt="Pelatihan Teknisi HP" className="w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-r from-background via-background/90 to-background/60" />
+      {/* Auto-carousel BG */}
+      <AnimatePresence mode="wait">
+        <motion.img
+          key={current}
+          src={heroImages[current]}
+          alt="Pelatihan Teknisi HP"
+          className="absolute inset-0 w-full h-full object-cover"
+          initial={{ opacity: 0, scale: 1.05 }}
+          animate={{ opacity: 1, scale: 1 }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 1 }}
+        />
+      </AnimatePresence>
+
+      {/* Overlay */}
+      <div className="absolute inset-0 bg-gradient-to-r from-background via-background/90 to-background/60" />
+
+      {/* Dots indicator */}
+      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex gap-2">
+        {heroImages.map((_, i) => (
+          <button
+            key={i}
+            onClick={() => setCurrent(i)}
+            className={`w-2.5 h-2.5 rounded-full transition-all ${
+              i === current ? "bg-accent w-6" : "bg-foreground/30"
+            }`}
+          />
+        ))}
       </div>
 
       <div className="relative z-10 max-w-6xl mx-auto px-4 py-20 md:py-32">
