@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Clock, MessageCircle } from "lucide-react";
 
-const WA_LINK = "https://wa.me/6281234567890?text=Halo%20Admin%2C%20saya%20ingin%20daftar%20pelatihan";
+const WA_LINK = "https://wa.me/6281269413344?text=Halo%20Admin%2C%20saya%20ingin%20daftar%20pelatihan";
 
 export default function FinalCTA() {
   return (
@@ -20,7 +20,7 @@ export default function FinalCTA() {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="#program" className="bg-accent text-accent-foreground font-bold text-lg px-10 py-4 rounded-xl hover:brightness-110 transition shadow-lg shadow-accent/20">
+            <a href="#program" className="shimmer-btn bg-accent text-accent-foreground font-bold text-lg px-10 py-4 rounded-xl hover:brightness-110 transition shadow-lg shadow-accent/20">
               Daftar Sekarang
             </a>
             <a href={WA_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 border-2 border-primary text-primary font-bold text-lg px-10 py-4 rounded-xl hover:bg-primary hover:text-primary-foreground transition">

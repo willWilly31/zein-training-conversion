@@ -1,6 +1,6 @@
 import { MessageCircle } from "lucide-react";
 
-const WA_LINK = "https://wa.me/+62812-6941-3344?text=Halo%20Admin%2C%20saya%20ingin%20bertanya%20tentang%20pelatihan";
+const WA_LINK = "https://wa.me/6281269413344?text=Halo%20Admin%2C%20saya%20ingin%20bertanya%20tentang%20pelatihan";
 
 export default function WhatsAppFloat() {
   return (

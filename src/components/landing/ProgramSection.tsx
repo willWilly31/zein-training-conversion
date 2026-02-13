@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
 import { Check, Star } from "lucide-react";
 
-const WA_REGULER = "https://wa.me/6281234567890?text=Halo%20Admin%2C%20saya%20ingin%20daftar%20Kelas%20Reguler";
-const WA_PRIVATE = "https://wa.me/6281234567890?text=Halo%20Admin%2C%20saya%20ingin%20daftar%20Kelas%20Private";
+const WA_REGULER = "https://wa.me/6281269413344?text=Halo%20Admin%2C%20saya%20ingin%20daftar%20Kelas%20Reguler";
+const WA_PRIVATE = "https://wa.me/6281269413344?text=Halo%20Admin%2C%20saya%20ingin%20daftar%20Kelas%20Private";
 
 const reguler = [
   "5–15 siswa per batch",
