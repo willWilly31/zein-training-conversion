@@ -2,16 +2,17 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useState, useEffect } from "react";
 import { Award, ShieldCheck, FileText } from "lucide-react";
 
-import training1 from "@/assets/training-1.jpeg";
-import training2 from "@/assets/training-2.jpeg";
-import training3 from "@/assets/training-3.jpeg";
-import training4 from "@/assets/training-4.jpeg";
-import photoTeam from "@/assets/photo-team.png";
-import photoTeam2 from "@/assets/photo-team-2.png";
-
 const WA_LINK = "https://wa.me/6281269413344?text=Halo%20Admin%2C%20saya%20ingin%20konsultasi%20pelatihan";
 
-const heroImages = [training1, training2, training3, training4, photoTeam, photoTeam2];
+const heroImages = [
+  "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/1.webp",
+  "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/12.jpeg",
+  "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/13.jpeg",
+  "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/490528303_9575768159179181_183322253921764556_n.jpg",
+  "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/WhatsApp%20Image%202026-02-09%20at%2008.13.15%20%281%29.jpeg",
+  "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/WhatsApp%20Image%202026-02-09%20at%2008.13.15%20%282%29.jpeg",
+  "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/WhatsApp%20Image%202026-02-09%20at%2008.15.01%20%281%29.jpeg",
+];
 
 const trustPoints = [
   { icon: Award, text: "Sertifikat Resmi" },

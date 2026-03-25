@@ -33,14 +33,23 @@ export default function ProblemSolution() {
         </div>
 
         {/* Solution */}
-        <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="bg-primary/10 border border-primary/20 rounded-2xl p-8 md:p-12 text-center">
-          <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/20 text-primary mb-6">
-            <Wrench size={32} />
+        <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="bg-primary/10 border border-primary/20 rounded-2xl overflow-hidden">
+          <div className="grid md:grid-cols-2 items-center">
+            <img
+              src="https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/490528303_9575768159179181_183322253921764556_n.jpg"
+              alt="Pelatihan LPK Zein"
+              className="w-full h-64 md:h-full object-cover"
+            />
+            <div className="p-8 md:p-12 text-center md:text-left">
+              <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/20 text-primary mb-6">
+                <Wrench size={32} />
+              </div>
+              <h3 className="text-2xl md:text-3xl font-extrabold mb-4">Solusinya?</h3>
+              <p className="text-muted-foreground text-lg">
+                <strong className="text-foreground">LPK Zein Training Center</strong> memberikan pelatihan praktik langsung dengan pendampingan sampai benar-benar bisa.
+              </p>
+            </div>
           </div>
-          <h3 className="text-2xl md:text-3xl font-extrabold mb-4">Solusinya?</h3>
-          <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            <strong className="text-foreground">LPK Zein Training Center</strong> memberikan pelatihan praktik langsung dengan pendampingan sampai benar-benar bisa.
-          </p>
         </motion.div>
       </div>
     </section>
