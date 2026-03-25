@@ -10,6 +10,12 @@ const facilities = [
   { icon: ShieldCheck, title: "Garansi Bisa", desc: "Jaminan bisa sampai mahir" },
 ];
 
+const facilityPhotos = [
+  "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/WhatsApp%20Image%202026-02-09%20at%2008.13.15%20%281%29.jpeg",
+  "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/WhatsApp%20Image%202026-02-09%20at%2008.15.01%20%281%29.jpeg",
+  "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/12.jpeg",
+];
+
 export default function FacilitiesSection() {
   return (
     <section id="fasilitas" className="py-20 px-4 bg-card/50">
@@ -19,6 +25,15 @@ export default function FacilitiesSection() {
             Fasilitas <span className="text-primary">Lengkap</span>
           </h2>
         </motion.div>
+
+        {/* Photo gallery */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12">
+          {facilityPhotos.map((src, i) => (
+            <motion.div key={i} initial={{ opacity: 0, scale: 0.95 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }} transition={{ delay: i * 0.1 }} className="overflow-hidden rounded-xl">
+              <img src={src} alt={`Fasilitas pelatihan ${i + 1}`} className="w-full h-48 object-cover hover:scale-105 transition-transform duration-500" />
+            </motion.div>
+          ))}
+        </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {facilities.map((f, i) => (

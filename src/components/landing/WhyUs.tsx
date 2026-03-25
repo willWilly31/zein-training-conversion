@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Hammer, GraduationCap, Users, Building, Briefcase } from "lucide-react";
-import trainingImg from "@/assets/training-2.jpeg";
+const trainingImg = "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/13.jpeg";
 
 const points = [
   { icon: Hammer, title: "Praktik Langsung", desc: "Setiap hari praktik dengan perangkat nyata" },
