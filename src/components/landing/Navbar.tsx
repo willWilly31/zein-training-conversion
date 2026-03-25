@@ -1,4 +1,4 @@
-import logo from "@/assets/logo.png";
+const logo = "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/logo.png";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 
