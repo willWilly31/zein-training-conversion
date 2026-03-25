@@ -17,10 +17,8 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto flex items-center justify-between px-4 py-3">
         <a href="#" className="flex items-center gap-1">
           <span className="text-2xl font-extrabold tracking-tight">
-            <span className="text-accent">ZEIN</span>
-          </span>
-          <span className="text-xs font-semibold text-muted-foreground leading-tight hidden sm:block">
-            Training<br />Center
+            <span className="text-accent">ZEIN</span>{" "}
+            <span className="text-foreground text-base font-bold">Training Center</span>
           </span>
         </a>
 
