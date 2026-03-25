@@ -1,5 +1,4 @@
 import { Menu, X } from "lucide-react";
-import { Menu, X } from "lucide-react";
 import { useState } from "react";
 
 const WA_LINK = "https://wa.me/6281269413344?text=Halo%20Admin%2C%20saya%20ingin%20bertanya%20tentang%20pelatihan";
