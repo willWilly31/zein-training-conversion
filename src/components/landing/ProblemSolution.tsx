@@ -36,7 +36,7 @@ export default function ProblemSolution() {
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="bg-primary/10 border border-primary/20 rounded-2xl overflow-hidden">
           <div className="grid md:grid-cols-2 items-center">
             <img
-              src="https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/490528303_9575768159179181_183322253921764556_n.jpg"
+              src="https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/12.jpeg"
               alt="Pelatihan LPK Zein"
               className="w-full h-64 md:h-full object-cover"
             />

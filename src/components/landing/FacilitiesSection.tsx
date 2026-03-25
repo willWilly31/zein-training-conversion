@@ -13,7 +13,7 @@ const facilities = [
 const facilityPhotos = [
   "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/WhatsApp%20Image%202026-02-09%20at%2008.13.15%20%281%29.jpeg",
   "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/WhatsApp%20Image%202026-02-09%20at%2008.15.01%20%281%29.jpeg",
-  "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/12.jpeg",
+  "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/490528303_9575768159179181_183322253921764556_n.jpg",
 ];
 
 export default function FacilitiesSection() {
