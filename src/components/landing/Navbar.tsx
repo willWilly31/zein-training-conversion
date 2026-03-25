@@ -1,4 +1,3 @@
-const logo = "https://pqf3k4ltkkhtm2vl.public.blob.vercel-storage.com/logo.png";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 
@@ -16,8 +15,13 @@ export default function Navbar() {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border">
       <div className="max-w-6xl mx-auto flex items-center justify-between px-4 py-3">
-        <a href="#" className="flex items-center gap-2">
-          <img src={logo} alt="LPK Zein Training Center" className="h-10" />
+        <a href="#" className="flex items-center gap-1">
+          <span className="text-2xl font-extrabold tracking-tight">
+            <span className="text-accent">ZEIN</span>
+          </span>
+          <span className="text-xs font-semibold text-muted-foreground leading-tight hidden sm:block">
+            Training<br />Center
+          </span>
         </a>
 
         {/* Desktop */}
